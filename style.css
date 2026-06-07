@@ -1,0 +1,73 @@
+body {
+    background-color: rgb(240, 230, 210);
+}
+
+header ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav li a {
+    color: rgb(100, 50, 20);
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header nav li a:hover {
+    text-decoration: underline;
+}
+
+main h2 {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(200, 180, 150);
+    padding: 5px;
+}
+
+.short-description {
+    color: rgb(80, 60, 40);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+.detailed-description {
+    color: rgb(60, 60, 60);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+.product-features {
+    list-style-type: none;
+    font-family: "Courier New", monospace;
+    color: rgb(80, 50, 30);
+    font-size: 14px;
+    padding-left: 0;
+}
+
+.product-features li {
+    background-image: url('2.gif');
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 16px 16px;
+    padding-left: 22px;
+    margin-bottom: 5px;
+}
+
+.product-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    vertical-align: middle;
+    margin-right: 20px;
+}

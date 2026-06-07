@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мир кофе - Каталог</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Меню</h1>
+        <ul>
+            <nav>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог кофе</a></li>
+            </nav>
+        </ul>
+    </header>
+    <hr>
+    
+    <main>
+        <h1>Каталог кофе</h1>
+        
+        <div class="filter-section">
+            <h3>Фильтр по странам:</h3>
+            <select id="countryFilter">
+                <option value="all">Все страны</option>
+                <option value="ethiopia">Эфиопия</option>
+                <option value="colombia">Колумбия</option>
+                <option value="indonesia">Индонезия</option>
+            </select>
+        </div>
+        
+        <div class="products-container" id="productsContainer">
+        </div>
+
+        <div class="cart-section">
+            <h2>Корзина</h2>
+            <div id="cartItems" class="cart-items">
+                <p>Корзина пуста</p>
+            </div>
+            
+            <div class="cart-total" id="cartTotal">
+                <strong>Итого: 0 ₽</strong>
+            </div>
+            
+            <div class="cart-buttons">
+                <button id="clearCartBtn">Очистить корзину</button>
+                <button id="payBtn">Оплатить</button>
+            </div>
+        </div>
+    </main>
+
+    <hr>
+    <footer>
+        <p>&copy; Все права защищены</p>
+    </footer>
+
+ 
+    <script src="catalog.js"></script>
+</body>
+</html>
